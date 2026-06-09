@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+:root{
+  --navy:#0F2744;
+  --gold:#F4B400;
+  --red:#D62828;
+  --light:#F8F9FB;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#ffffff;
+  color:#4879e1;
+}
+
+h1,h2,h3,h4,h5,h6{
+  font-family:'Montserrat',sans-serif;
+}
+
+.hero-gradient{
+  background:
+  linear-gradient(
+  135deg,
+  #0F2744 0%,
+  #15385f 60%,
+  #1e4d80 100%);
+}
+
+.btn-primary{
+  @apply bg-red-600 text-white px-6 py-3 rounded-xl font-bold hover:scale-105 transition;
+}
+
+.btn-secondary{
+  @apply bg-white text-slate-900 px-6 py-3 rounded-xl font-bold hover:scale-105 transition;
+}
+
+.section{
+  @apply max-w-7xl mx-auto px-6 lg:px-8;
+}
